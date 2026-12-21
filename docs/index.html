@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nederlands</title>
+<meta name="description" content="Нидерландский для себя: уроки по неделям, упражнения, карточки и озвучка слов.">
+<meta name="theme-color" content="#1d3c94">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1533);
+--ink:light-dark(#101c3f,#e9eefc);
+--soft:light-dark(#4a5578,#a9b5d8);
+--line:light-dark(#d9e1f5,#26366a);
+--tile:light-dark(#eef3ff,#14224d);
+--blue:light-dark(#1f45a6,#9db8ff);
+--deep:light-dark(#1d3c94,#1c3380);
+--or:#ff6b1a;
+--ort:light-dark(#c2410c,#ffb15c);
+--bad:light-dark(#c62828,#ff8a80);
+--sky1:light-dark(#2d58c4,#0f1d4d);
+--sky2:light-dark(#1d3c94,#16296a);
+--far:light-dark(#4f76d8,#22377a);
+--f0:light-dark(#f6f8ff,#c3cff2);
+--f1:light-dark(#d4e0ff,#a3b5e8);
+--f2:light-dark(#b6c9ff,#8aa0dc);
+--f3:light-dark(#e8eeff,#b3c1ec);
+--win:light-dark(#1d3c94,#0c1840);
+--quay:light-dark(#a3b6ec,#3a4f90);
+--w1:light-dark(#3060cc,#1b3172);
+--w2:light-dark(#173a8f,#0a1536);
+--spk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3z'/%3E%3Cpath d='M16.5 12A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-family:Unbounded,Onest,system-ui,sans-serif;line-height:1.12;font-weight:600}
+a{color:var(--blue)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+.hero{background:linear-gradient(180deg,var(--sky1),var(--sky2));color:#fff;padding-top:clamp(22px,5vw,44px)}
+.hero>div{max-width:760px;margin:0 auto;padding:0 max(16px,4vw)}
+.hero h1{font-size:clamp(38px,10vw,52px);line-height:1.05;margin:0;color:#fff;font-weight:700}
+.hero p{margin:8px 0 0;color:#dfe7ff}
+.inst{margin-top:14px;background:#fff;color:#1d3c94}
+#city{display:block;width:100%;height:clamp(140px,30vh,250px);margin-top:6px}
+#city .far{fill:var(--far)}#city .f0{fill:var(--f0)}#city .f1{fill:var(--f1)}#city .f2{fill:var(--f2)}#city .f3{fill:var(--f3)}
+#city .sh{fill:#0b1a4a;opacity:.16}#city .win{fill:var(--win)}#city .lit{fill:#ffb15c}
+#city .quay{fill:var(--quay)}#city .ref{fill:#fff;opacity:.3}#city .bike{fill:none;stroke:var(--win);stroke-width:1.6;stroke-linecap:round}
+#city .s1{stop-color:var(--w1)}#city .s2{stop-color:var(--w2)}
+body:not([data-view=home]) .hero{display:none}
+
+main{max-width:760px;margin:0 auto;padding:20px max(16px,4vw) 32px}
+section{margin-block:28px}
+h2{font-size:22px;margin:0 0 12px}
+.soft{color:var(--soft)}
+.lab{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--ort)}
+.ttl{font-size:clamp(32px,7vw,44px);line-height:1.05;margin:6px 0 14px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.row.three>*{flex:1 1 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border:0;border-radius:12px;background:var(--blue);color:var(--bg);font-weight:600;text-decoration:none;cursor:pointer;text-align:center}
+.btn.alt{background:var(--tile);color:var(--blue)}
+.ex .btn.alt,.now .btn.alt{background:var(--bg)}
+.btn:disabled{opacity:.5}
+.note{background:var(--tile);border-radius:12px;padding:12px 14px;font-size:15.5px}
+
+.now{background:var(--tile);border-radius:18px;padding:20px;margin-top:0}
+.now h2{font-size:clamp(22px,5.5vw,28px)}
+.now p{margin:0}
+.days,.map{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.days li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.days b,.map b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tile);color:var(--blue);font-family:Unbounded,Onest,sans-serif;font-size:14px}
+.days .key b{background:var(--or);color:#fff}
+.days small{color:var(--soft);font-size:14px;white-space:nowrap}
+.map li>*{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.map strong{display:block;font-weight:600}
+.map small{display:block;color:var(--soft);font-size:15px}
+.map .now b{background:var(--blue);color:var(--bg);box-shadow:0 0 0 3px var(--or)}
+.map .next{opacity:.55}
+
+.toc{display:flex;gap:8px;margin:4px 0 18px;padding-bottom:4px}
+.toc button,.chipb{flex:none;border:1.5px solid var(--line);background:none;border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600;cursor:pointer;color:var(--ink)}
+.md h2{font-size:21px;margin:34px 0 12px}
+.md h3{font-size:17px;margin:22px 0 8px}
+.md table{border-collapse:collapse;width:100%;font-size:15.5px}
+.md th,.md td{border-bottom:1px solid var(--line);padding:8px 12px 8px 0;text-align:left;vertical-align:top}
+.md th{font-weight:600;color:var(--soft);font-size:14px}
+.md blockquote{margin:12px 0;padding:12px 16px;background:var(--tile);border-radius:12px}
+.md blockquote p{margin:0}
+.md hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.md code{background:var(--tile);padding:1px 6px;border-radius:6px;font-size:.92em}
+.md details{background:var(--tile);border-radius:12px;padding:10px 14px;margin:14px 0}
+.md summary{cursor:pointer;font-weight:600}
+.md li{margin:4px 0}
+.say{background:none;border:0;border-bottom:1.5px dotted var(--blue);border-radius:0;padding:0 1px;margin:0;cursor:pointer;text-align:inherit}
+.say::after{content:"";display:inline-block;width:.8em;height:.8em;margin-left:.25em;vertical-align:-.06em;background:var(--blue);-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+.say.on{color:var(--ort)}.say.on::after{background:var(--ort)}
+.mute .say{border:0;cursor:auto}.mute .say::after,.mute #say,.mute .hear,.mute .lis{display:none}
+
+.ex{background:var(--tile);border-radius:16px;padding:16px;margin:16px 0}
+.ex h3{margin:0 0 6px;font-size:17px}
+.ex>p{margin:0}
+.items{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:12px}
+.items li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 1.5em;align-items:center;gap:6px 10px;margin:0}
+.items label{font-weight:600}
+.nt{grid-column:1/-1;margin:0;font-size:15px;color:var(--soft)}.nt:empty{display:none}
+.lis{border:0;background:none;color:var(--blue);font-weight:600;padding:4px 6px;margin-left:4px;cursor:pointer;min-height:32px}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:46px;width:100%}
+textarea{display:block;margin-top:14px;resize:vertical;line-height:1.5}
+input:focus-visible,textarea:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 40%,transparent);outline-offset:0;border-color:var(--blue)}
+.mk{font-weight:700;font-size:20px;text-align:center}.mk.ok{color:var(--blue)}.mk.mid{color:var(--ort)}.mk.bad{color:var(--bad)}
+.fb{margin-top:12px}.fb:empty{display:none}
+.fb.done{background:var(--bg);border-radius:12px;padding:12px 14px}
+.fb p{margin:0 0 6px}.fb small{color:var(--soft);font-size:14px}
+@media(max-width:480px){.items:not(.short) li{grid-template-columns:minmax(0,1fr) 1.5em}.items:not(.short) label{grid-column:1/-1}.items.short li{grid-template-columns:5.5em minmax(0,1fr) 1.5em}}
+
+.chips{display:flex;gap:8px;padding-bottom:4px}
+.chips a{flex:none;display:flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--tile);color:var(--blue);font-weight:600;text-decoration:none}
+.chips a.on{background:var(--blue);color:var(--bg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.bar span{margin-left:auto;font-size:15px}
+.card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;width:100%;min-height:min(48vh,340px);padding:32px 22px;border:0;border-radius:22px;background:var(--deep);color:#fff;text-align:center;cursor:pointer;box-shadow:inset 0 0 0 10px var(--deep),inset 0 0 0 11.5px rgba(255,255,255,.35)}
+.card .big{font-family:Unbounded,Onest,sans-serif;font-size:clamp(26px,7vw,38px);line-height:1.15;font-weight:600}
+.card .ans{font-size:22px;font-weight:600;color:#ffd2b5}
+.card .soft{color:#c9d4f5;font-size:15px}
+.card.fin{cursor:default}
+
+.toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:6;width:min(92vw,460px);padding:12px 16px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:15.5px;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs a{display:flex;align-items:center;justify-content:center;min-height:58px;margin-top:-1px;border-top:3px solid transparent;color:var(--soft);font-weight:600;font-size:15px;text-decoration:none}
+.tabs a.on{color:var(--blue);border-top-color:var(--or)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body data-view="home">
+<header class="hero">
+  <div>
+    <h1>Nederlands</h1>
+    <p>Нидерландский для себя · 12 недель до A1</p>
+    <button type="button" class="btn inst" id="install" hidden>Установить приложение</button>
+  </div>
+  <svg id="city" viewBox="0 0 420 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</header>
+<main id="view"><p class="soft">Загружаю уроки…</p></main>
+<div class="toast" id="toast" role="status" hidden></div>
+<nav class="tabs" aria-label="Разделы">
+  <a href="#lessons" data-tab="lessons" class="on">Уроки</a>
+  <a href="#cards" data-tab="cards">Карточки</a>
+  <a href="#plan" data-tab="plan">План</a>
+  <a href="#progress" data-tab="progress">Прогресс</a>
+</nav>
+<script src="vendor/marked.min.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const synth = window.speechSynthesis || null;
+
+let D = null;                         // data.json
+let store = { drafts: {}, results: {} };
+let deck = null, cardsAll = [], speaking = null;
+
+/* ---------- память телефона ---------- */
+const KEY = 'nl-v1';
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s?.drafts) store = { drafts: s.drafts, results: s.results || {} }; } catch {}
+let saveT = 0;
+const persist = () => { clearTimeout(saveT); saveT = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {} }, 300); };
+
+let toastT = 0;
+const toast = text => { const t = $('toast'); t.textContent = text; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 3500); };
+
+/* ---------- озвучка ---------- */
+const nlVoice = () => synth?.getVoices().find(v => /^nl([-_]|$)/i.test(v.lang));
+const cleanSay = s => s.replace(/…|\.\.\./g, ' ').replace(/\(.*?\)|«.*?»/g, ' ').replace(/\s+/g, ' ').trim();
+const speak = (text, btn) => {
+  if (!text || !synth) return;
+  speaking?.classList.remove('on'); speaking = btn; btn?.classList.add('on');
+  const done = () => { btn?.classList.remove('on'); if (speaking === btn) speaking = null; };
+  try {
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'nl-NL'; const v = nlVoice(); if (v) u.voice = v; u.rate = 0.85;
+    u.onend = done; u.onerror = done;
+    synth.speak(u);
+  } catch { done(); }
+};
+let voicesKnown = false;
+const voiceHint = () => {
+  const h = $('voicehint'); if (!h) return;
+  h.hidden = !(synth && voicesKnown && !nlVoice());
+};
+if (!synth) document.body.classList.add('mute');
+synth?.addEventListener?.('voiceschanged', () => { voicesKnown = true; voiceHint(); });
+setTimeout(() => { voicesKnown = true; voiceHint(); }, 2500);
+synth?.getVoices();
+
+/* ---------- markdown ---------- */
+const md = text => window.marked?.parse ? window.marked.parse(text) : `<pre>${esc(text)}</pre>`;
+const enhance = (el, sayable) => {
+  el.querySelectorAll('table').forEach(t => {
+    const w = document.createElement('div'); w.className = 'scroll'; t.before(w); w.append(t);
+    if ((t.rows[0]?.cells.length || 0) >= 4) t.classList.add('stack');
+  });
+  el.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+  if (sayable) el.querySelectorAll('em').forEach(em => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'say'; b.lang = 'nl';
+    em.replaceWith(b); b.append(em);
+  });
+};
+const toc = el => {
+  const hs = [...el.querySelectorAll('h2')];
+  hs.forEach((h, i) => { h.id = 'sec-' + i; });
+  return hs.length > 1 ? `<nav class="scroll toc" aria-label="Разделы">${hs.map((h, i) => `<button type="button" data-jump="sec-${i}">${esc(h.textContent.replace(/^\d+\.\s*/, ''))}</button>`).join('')}</nav>` : '';
+};
+
+/* ---------- данные ---------- */
+const cur = () => D.lessons[D.lessons.length - 1];
+const lessonBy = n => D.lessons.find(l => l.n === n);
+
+/* ---------- главная ---------- */
+const vHome = () => {
+  const L = cur(), m = D.map.find(r => r.n === L.n);
+  const goal = m ? m.goal[0].toUpperCase() + m.goal.slice(1) + '.' : '';
+  const days = D.week.map(r => `<li${/урок/i.test(r.what) ? ' class="key"' : ''}><b>${esc(r.day)}</b><span>${esc(r.what)}</span><small>${esc(r.time)}</small></li>`).join('');
+  const map = D.map.map(r => {
+    const has = lessonBy(r.n), st = r.n === L.n ? 'now' : has ? 'open' : 'next';
+    const inner = `<b>${r.n}</b><span><strong>${esc(r.topic)}</strong><small>${esc(r.goal)}</small></span>`;
+    return `<li class="${st}">${has ? `<a href="#lesson-${r.n}">${inner}</a>` : `<div>${inner}</div>`}</li>`;
+  }).join('');
+  return `<section class="now">
+      <p class="lab">Сейчас · неделя ${L.n} из ${D.map.length}</p>
+      <h2>Урок ${L.n}. ${esc(L.title)}</h2>
+      <p>${esc(goal)}</p>
+      <div class="row"><a class="btn" href="#lesson-${L.n}">Открыть урок</a><a class="btn alt" href="#cards-${L.n}">Карточки · ${L.cards.length}</a></div>
+    </section>
+    <section><h2>Неделя по дням</h2><ol class="days">${days}</ol>
+      <p class="soft">Пропустили день — просто делайте следующий по номеру. В плохой день хватит 5 минут Duolingo.</p></section>
+    <section><h2>12 недель</h2><ol class="map">${map}</ol></section>`;
+};
+
+/* ---------- упражнения ---------- */
+const kOf = (L, e) => `l${L.n}-${e.id}`;
+const answersOf = (L, e) => { const k = kOf(L, e); return e.free ? [$(k)?.value ?? ''] : e.items.map((_, j) => $(`${k}-${j}`)?.value ?? ''); };
+const exHtml = (L, e, i) => {
+  const k = kOf(L, e), d = store.drafts;
+  const body = e.free
+    ? `<textarea id="${k}" rows="7" aria-label="Ваш ответ" placeholder="${esc(e.placeholder || '')}">${esc(d[k] ?? '')}</textarea>`
+    : `<ol class="items${e.items.every(it => it.q.length <= 10) ? ' short' : ''}">${e.items.map((it, j) => {
+        const id = `${k}-${j}`;
+        return `<li><label for="${id}">${esc(it.q)}</label><input id="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(d[id] ?? '')}"><span class="mk" id="${id}-mk"></span><p class="nt" id="${id}-nt"></p></li>`;
+      }).join('')}</ol>`;
+  const main = e.check === 'claude' ? '' : `<button type="button" class="btn" data-check="${i}">${e.check === 'ref' ? 'Сравнить с образцом' : 'Проверить'}</button>`;
+  return `<section class="ex" data-n="${L.n}" data-i="${i}">
+      <h3>Упражнение ${i + 1}. ${esc(e.title)}</h3><p>${esc(e.task)}</p>${body}
+      <div class="row">${main}<button type="button" class="btn${main ? ' alt' : ''}" data-copy="${i}">Скопировать для Claude</button></div>
+      <div class="fb" id="${k}-fb" aria-live="polite"></div>
+    </section>`;
+};
+const norm = s => s.toLowerCase().replace(/ё/g, 'е').replace(/[^\p{L}\s-]/gu, ' ').replace(/\s+/g, ' ').trim();
+const fits = (x, v, strict) => {
+  if (v.includes('…')) { const p = norm(v.replace(/…/g, '')); return x.startsWith(p + ' '); }
+  const w = norm(v);
+  return x === w || (strict && x.split(' ').includes(w));
+};
+const matchCheck = (e, a) => {
+  const items = e.items.map((it, j) => {
+    const vs = it.a.split('|'), x = norm(a[j] || '');
+    if (!x) return { status: 'empty', fix: vs[0] };
+    if (vs.some(v => fits(x, v, e.strict))) return { status: 'ok' };
+    return { status: e.strict ? 'wrong' : 'close', fix: vs[0] };
+  });
+  const good = items.filter(i => i.status === 'ok').length, all = items.length;
+  const summary = e.strict
+    ? `Верно ${good} из ${all}.` + (good === all ? ' Отлично!' : ' Правильные ответы — под словами.')
+    : `Совпало с образцом ${good} из ${all}.` + (good === all ? ' Отлично!' : ' Где стоит ≈, сравните с образцом: ваш вариант тоже может быть верным. Сомневаетесь — скопируйте для Claude.');
+  return { summary, items };
+};
+const refCheck = e => ({
+  summary: 'Сравните свою запись с образцом и послушайте слова. Сомневаетесь — скопируйте для Claude.',
+  items: e.items.map(it => ({ status: 'ref', fix: it.a, say: it.q }))
+});
+const MK = { ok: ['✓', 'ok'], close: ['≈', 'mid'], wrong: ['✗', 'bad'], empty: ['—', 'mid'], ref: ['', ''] };
+const showResult = (L, e, r, at) => {
+  const k = kOf(L, e), fb = $(k + '-fb'); if (!fb) return;
+  if (!e.free) e.items.forEach((_, j) => {
+    const it = r.items[j], mk = $(`${k}-${j}-mk`), nt = $(`${k}-${j}-nt`); if (!it || !mk || !nt) return;
+    const [sym, cls] = MK[it.status] || ['', ''];
+    mk.textContent = sym; mk.className = 'mk ' + cls;
+    nt.replaceChildren();
+    if (it.status !== 'ok' && it.fix) nt.append((it.status === 'wrong' ? 'Правильно: ' : 'Образец: ') + it.fix);
+    if (it.say) { const b = document.createElement('button'); b.type = 'button'; b.className = 'lis'; b.dataset.say = it.say; b.textContent = 'Послушать'; nt.append(b); }
+  });
+  fb.className = 'fb done'; fb.replaceChildren();
+  const p = document.createElement('p'); p.textContent = r.summary; fb.append(p);
+  if (at) { const s = document.createElement('small'); s.textContent = 'Проверено ' + new Date(at).toLocaleString('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); fb.append(s); }
+};
+const copyText = (L, list) => [
+  'Проверь, пожалуйста, моё упражнение по нидерландскому. Я новичок (A0–A1), учу язык для себя. Объясни ошибки по-русски, коротко.',
+  `Урок ${L.n} «${L.title}».`,
+  ...list.map(({ e, i, a }) => `Упражнение ${i + 1} «${e.title}». ${e.task}\n` +
+    (e.free ? a[0].trim() || '(пусто)' : e.items.map((it, j) => `${j + 1}. ${it.q} → ${a[j]?.trim() || '(пусто)'}`).join('\n')))
+].join('\n\n');
+const copy = async text => {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch {}
+  if (!ok) {
+    const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;opacity:0';
+    document.body.append(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  toast(ok ? 'Скопировано. Вставьте в чат с Claude — он проверит.' : 'Не получилось скопировать. Выделите текст ответа вручную.');
+};
+
+/* ---------- урок ---------- */
+const vLesson = (n, el) => {
+  const L = lessonBy(n); if (!L) { location.hash = 'lessons'; return; }
+  el.innerHTML = `<article><a class="back" href="#lessons">← Все уроки</a>
+      <p class="lab">Урок ${L.n} из ${D.map.length}</p><h1 class="ttl">${esc(L.title)}</h1>
+      <p class="soft hear">Нажмите на нидерландское слово — оно прозвучит.</p>
+      <p class="note" id="voicehint" hidden>На телефоне нет нидерландского голоса, поэтому слова читаются с акцентом. Добавьте его: Настройки → Специальные возможности (или Система → Язык и ввод) → Синтез речи → шестерёнка у «Синтезатор речи Google» → Установить голосовые данные → Nederlands.</p>
+      <div class="md" id="md"></div>
+      <div class="row"><a class="btn alt" href="#cards-${L.n}">Карточки урока · ${L.cards.length}</a></div></article>`;
+  const box = $('md');
+  box.innerHTML = md(L.md);
+  box.querySelector('h1')?.remove();
+  enhance(box, true);
+  const h = [...box.querySelectorAll('h2')].find(x => /Упражнения/i.test(x.textContent));
+  if (h && L.exercises.length) {
+    let s = h.nextElementSibling;
+    while (s && s.tagName !== 'H2' && !(s.tagName === 'HR' && s.nextElementSibling?.tagName === 'H2')) { const nx = s.nextElementSibling; s.remove(); s = nx; }
+    h.insertAdjacentHTML('afterend', `<div class="exs" data-n="${L.n}">${L.exercises.map((e, i) => exHtml(L, e, i)).join('')}
+      <div class="row"><button type="button" class="btn alt" data-copyall="${L.n}">Скопировать все ответы урока</button></div></div>`);
+    L.exercises.forEach(e => { const r = store.results[kOf(L, e)]; if (r) showResult(L, e, r.r, r.at); });
+  }
+  box.insertAdjacentHTML('beforebegin', toc(box));
+  voiceHint();
+};
+
+/* ---------- карточки ---------- */
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const vCards = (n, el) => {
+  const ls = n ? [lessonBy(n)].filter(Boolean) : D.lessons;
+  cardsAll = ls.flatMap(l => l.cards.map((c, i) => ({ ...c, id: `${l.n}-${i}` })));
+  const key = n ? 'l' + n : 'all';
+  if (!deck || deck.key !== key || !deck.order.every(id => cardsAll.some(c => c.id === id)))
+    deck = { key, order: shuffle(cardsAll.map(c => c.id)), dir: deck?.dir || 'nl', flipped: false };
+  el.innerHTML = `<section style="margin-top:0"><h1 class="ttl">Карточки</h1>
+      <nav class="scroll chips" aria-label="Какие карточки"><a href="#cards" class="${n ? '' : 'on'}">Все</a>${D.lessons.map(l => `<a href="#cards-${l.n}" class="${n === l.n ? 'on' : ''}">Урок ${l.n}</a>`).join('')}</nav>
+      <div class="bar"><button type="button" class="chipb" id="dir"></button><button type="button" class="chipb" id="mix">Перемешать</button><span id="cnt" class="soft"></span></div>
+      <div id="stage"></div></section>`;
+  drawCard();
+};
+const drawCard = () => {
+  const st = $('stage'); if (!st) return;
+  $('dir').textContent = deck.dir === 'nl' ? 'NL → RU' : 'RU → NL';
+  const left = deck.order.length, total = cardsAll.length;
+  $('cnt').textContent = left ? `осталось ${left} из ${total}` : '';
+  if (!left) {
+    st.innerHTML = `<div class="card fin"><span class="big">Все ${total} пройдены</span><span class="soft">Можно ещё раз — порядок будет другим.</span></div>
+      <div class="row three"><button type="button" class="btn" id="restart">Начать заново</button></div>`;
+    return;
+  }
+  const c = cardsAll.find(x => x.id === deck.order[0]);
+  if (!c) { deck.order.shift(); return drawCard(); }
+  const nl = deck.dir === 'nl', front = nl ? c.nl : c.ru, back = nl ? c.ru : c.nl;
+  st.innerHTML = `<button type="button" class="card" id="card" aria-live="polite">
+      <span class="big"${nl ? ' lang="nl"' : ''}>${esc(front)}</span>
+      ${deck.flipped
+        ? `<span class="ans"${nl ? '' : ' lang="nl"'}>${esc(back)}</span>${c.hint ? `<span class="soft">${esc(c.hint)}</span>` : ''}`
+        : `<span class="soft">Нажмите, чтобы увидеть ${nl ? 'перевод' : 'ответ'}</span>`}
+    </button>
+    <div class="row three"><button type="button" class="btn alt" id="say"${!nl && !deck.flipped ? ' disabled' : ''}>Послушать</button><button type="button" class="btn alt" id="again">Ещё раз</button><button type="button" class="btn" id="know">Знаю</button></div>`;
+};
+
+/* ---------- план и прогресс ---------- */
+const vDoc = (text, title, el) => {
+  el.innerHTML = `<article><h1 class="ttl">${esc(title)}</h1><div class="md" id="md"></div></article>`;
+  const box = $('md'); box.innerHTML = md(text); box.querySelector('h1')?.remove();
+  enhance(box, false);
+  box.insertAdjacentHTML('beforebegin', toc(box));
+};
+
+/* ---------- город в шапке ---------- */
+const gable = (t, x, w, top, g) => {
+  const b = top + g, B = 118, r = x + w;
+  if (t === 'step') { const s = w * 0.12, q = g / 3; return `M${x} ${B}V${b}h${s}v${-q}h${s}v${-q}h${s}v${-q}h${w - 6 * s}v${q}h${s}v${q}h${s}v${q}h${s}V${B}Z`; }
+  if (t === 'neck') { const n = w * 0.45, nx = x + (w - n) / 2; return `M${x} ${B}V${b}Q${x} ${b - g * 0.35} ${nx} ${b - g * 0.45}V${top + 6}L${x + w / 2} ${top}L${nx + n} ${top + 6}V${b - g * 0.45}Q${r} ${b - g * 0.35} ${r} ${b}V${B}Z`; }
+  if (t === 'bell') return `M${x} ${B}V${b}C${x} ${b - g * 0.5} ${x + w * 0.25} ${b - g * 0.45} ${x + w * 0.3} ${b - g * 0.7}Q${x + w / 2} ${top - 4} ${x + w * 0.7} ${b - g * 0.7}C${x + w * 0.75} ${b - g * 0.45} ${r} ${b - g * 0.5} ${r} ${b}V${B}Z`;
+  return `M${x} ${B}V${b}L${x + w / 2} ${top}L${r} ${b}V${B}Z`;
+};
+const city = () => {
+  const svg = $('city'); if (!svg) return;
+  const B = 118;
+  const H = [['step', 52, 70], ['neck', 44, 84], ['bell', 50, 76], ['spout', 40, 96], ['step', 46, 62], ['bell', 48, 88], ['neck', 46, 74], ['step', 52, 92]];
+  let x = 12, out = '';
+  H.forEach(([t, w, h], i) => {
+    const top = B - h, g = Math.round(w * 0.42), b = top + g;
+    out += `<path class="f${i % 4}" d="${gable(t, x, w, top, g)}"/><rect class="sh" x="${x + w - 5}" y="${b}" width="5" height="${B - b}"/>`;
+    const cols = w < 46 ? 2 : 3, ww = Math.round(w * 0.16), gap = (w - cols * ww) / (cols + 1);
+    let row = 0;
+    for (let y = b + 8; y <= B - 34; y += 16, row++)
+      for (let c = 0; c < cols; c++)
+        out += `<rect class="${(i + c + row) % 5 === 2 ? 'lit' : 'win'}" x="${(x + gap + c * (ww + gap)).toFixed(1)}" y="${y}" width="${ww}" height="10" rx="1"/>`;
+    out += `<rect class="win" x="${(x + w / 2 - ww / 2).toFixed(1)}" y="${B - 16}" width="${ww}" height="16" rx="2"/>`;
+    out += `<rect class="win" x="${x + w / 2 - 3}" y="${(top + g * 0.5 - 4).toFixed(1)}" width="6" height="8" rx="1"/>`;
+    x += w + 2;
+  });
+  const far = `<path class="far" d="M0 118V74h22v-6h30v14h34V60h18v10h40V54h24v18h30V48h4V30l6-22 6 22v18h4V118H0zM270 118V66h36v-8h30v20h38V62h46v56z"/>`;
+  const refs = [[30, 132, 40], [120, 138, 28], [210, 130, 46], [300, 140, 34], [360, 133, 30], [70, 144, 22]]
+    .map(([rx, ry, rw]) => `<rect class="ref" x="${rx}" y="${ry}" width="${rw}" height="1.6" rx=".8"/>`).join('');
+  svg.innerHTML = `<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs>
+    ${far}${out}<rect class="quay" x="0" y="${B}" width="420" height="6"/><rect x="0" y="${B + 6}" width="420" height="26" fill="url(#wg)"/>${refs}
+    <g class="bike"><circle cx="338" cy="111" r="6"/><circle cx="357" cy="111" r="6"/><path d="M338 111l7-10h9l3 10M345 101l4 10h-11M354 101l-1-4M342 99h6"/></g>`;
+};
+
+/* ---------- навигация ---------- */
+const route = () => {
+  if (!D) return;
+  const h = location.hash.slice(1) || 'lessons', el = $('view');
+  let m, tab = 'lessons', view = 'home';
+  if ((m = h.match(/^lesson-(\d+)$/))) { view = 'lesson'; vLesson(+m[1], el); }
+  else if ((m = h.match(/^cards(?:-(\d+))?$/))) { tab = view = 'cards'; vCards(m[1] ? +m[1] : 0, el); }
+  else if (h === 'plan') { tab = view = 'plan'; vDoc(D.plan, 'План', el); }
+  else if (h === 'progress') { tab = view = 'progress'; vDoc(D.progress, 'Прогресс', el); }
+  else el.innerHTML = vHome();
+  document.body.dataset.view = view;
+  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
+};
+
+document.addEventListener('click', ev => {
+  const t = ev.target.closest('button'); if (!t || t.disabled) return;
+  if (t.dataset.say) return void speak(t.dataset.say, t);
+  if (t.classList.contains('say')) return void speak(cleanSay(t.textContent), t);
+  if (t.dataset.jump) return void $(t.dataset.jump)?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  const sec = t.closest('.ex'), L = sec ? lessonBy(+sec.dataset.n) : null;
+  if (t.dataset.check && L) {
+    const e = L.exercises[+t.dataset.check], a = answersOf(L, e);
+    if (!a.some(x => x.trim())) { const fb = $(kOf(L, e) + '-fb'); fb.className = 'fb'; fb.textContent = 'Сначала напишите ответ.'; return; }
+    const r = e.check === 'ref' ? refCheck(e) : matchCheck(e, a), at = Date.now();
+    store.results[kOf(L, e)] = { r, at }; persist();
+    return void showResult(L, e, r, at);
+  }
+  if (t.dataset.copy && L) { const i = +t.dataset.copy, e = L.exercises[i]; return void copy(copyText(L, [{ e, i, a: answersOf(L, e) }])); }
+  if (t.dataset.copyall) {
+    const LL = lessonBy(+t.dataset.copyall); if (!LL) return;
+    return void copy(copyText(LL, LL.exercises.map((e, i) => ({ e, i, a: answersOf(LL, e) }))));
+  }
+  if (t.id === 'install') return void installApp();
+  if (!deck) return;
+  switch (t.id) {
+    case 'card': deck.flipped = !deck.flipped; break;
+    case 'know': deck.order.shift(); deck.flipped = false; break;
+    case 'again': deck.order.push(deck.order.shift()); deck.flipped = false; break;
+    case 'dir': deck.dir = deck.dir === 'nl' ? 'ru' : 'nl'; deck.flipped = false; break;
+    case 'mix': deck.order = shuffle(deck.order); deck.flipped = false; break;
+    case 'restart': deck.order = shuffle(cardsAll.map(c => c.id)); deck.flipped = false; break;
+    case 'say': { const c = cardsAll.find(x => x.id === deck.order[0]); if (c) speak(cleanSay(c.nl), t); return; }
+    default: return;
+  }
+  drawCard();
+  if (t.id !== 'card') $('card')?.focus({ preventScroll: true });
+});
+document.addEventListener('input', ev => {
+  const f = ev.target;
+  if (f.id && f.closest?.('.ex')) { store.drafts[f.id] = f.value; persist(); }
+});
+addEventListener('hashchange', () => { route(); scrollTo(0, 0); });
+
+/* ---------- установка как приложения ---------- */
+let installEvt = null;
+const installApp = async () => {
+  if (!installEvt) return;
+  installEvt.prompt();
+  try { await installEvt.userChoice; } catch {}
+  installEvt = null; $('install').hidden = true;
+};
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('install').hidden = false; });
+addEventListener('appinstalled', () => { installEvt = null; $('install').hidden = true; });
+if ('serviceWorker' in navigator) addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+
+/* ---------- старт ---------- */
+city();
+fetch('data.json')
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { D = d; route(); })
+  .catch(() => { $('view').innerHTML = '<p class="soft">Не получилось загрузить уроки. Проверьте интернет и откройте приложение ещё раз.</p>'; });
+}
+</script>
+</body>
+</html>
